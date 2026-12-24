@@ -1,4 +1,7 @@
 # mandelbrot-ios
+
+![GitHub License](https://img.shields.io/github/license/kreier/mandelbrot-ios)
+
 Mandelbrot on the iPhone
 
 ## Compatibilty
